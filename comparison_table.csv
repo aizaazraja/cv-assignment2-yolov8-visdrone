@@ -1,0 +1,16 @@
+Metric,Baseline (COCO yolov8n),Fine-tuned (VisDrone),Change
+Precision,0.1059,0.3491,+229.7%
+Recall,0.0402,0.247,+514.4%
+mAP@0.5,0.0287,0.2032,+608.0%
+mAP@0.5:0.95,0.0166,0.1207,+627.1%
+Inference time (ms/img),12.96,6.18,-52.3%
+Total time pre+inf+post (ms/img),104.75,8.81,-91.6%
+FPS,9.5,113.5,+1094.7%
+"mAP@0.5, 6 common classes only",0.0478,0.2648,+454.0%
+"mAP@0.5:0.95, 6 common classes only",0.0276,0.159,+476.1%
+Precision @conf0.25 (micro),0.629,0.6068,-3.5%
+Recall @conf0.25 (micro),0.0619,0.3535,+471.1%
+False positives per image @conf0.25,1.7,10.68,+528.2%
+Recall small objects (<32x32 px),0.0116,0.2114,+1722.4%
+Recall medium objects,0.1518,0.638,+320.3%
+Recall large objects,0.3084,0.7721,+150.4%
